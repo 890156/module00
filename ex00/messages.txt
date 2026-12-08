@@ -1,0 +1,231 @@
+
+MESSAGE 1
+
+- Tool used:
+  ChatGPT
+
+- Original prompt:
+  Write an email to my boss asking about the company's relocation plans.
+
+- Result:
+
+  Dear [Boss's Name],
+
+  I hope you are doing well.
+
+  I am writing to kindly ask if there are any updates regarding the company's relocation plans. I would appreciate it if you could share any available information about the expected timeline and potential changes.
+
+  Thank you for your time and clarification.
+
+  Best regards,
+  [Your Name]
+
+
+- Improved prompt:
+
+  I am a project manager, and my manager's name is Marek. Our company is planning to relocate its headquarters to another planet in five weeks.
+
+  Write a professional and polite email to my manager asking about the relocation arrangements. I would like to know the exact moving date, what employees need to prepare, whether the company will cover moving expenses, and what arrangements will be made for employees.
+
+  Keep the email clear, friendly, and professional, and include a suitable subject line.
+
+- Result:
+
+  Dear Marek,
+
+  I hope you are doing well.
+
+  As the company is planning to relocate its headquarters to another planet in five weeks, I would like to ask for some clarification regarding the upcoming relocation arrangements.
+
+  Could you please share the exact moving date and provide more information about what employees need to prepare in advance?
+
+  I would also appreciate clarification on the following points:
+
+  - Will the company cover relocation and transportation expenses?
+  - What arrangements will be made to support employees during the relocation?
+  - Will the company provide accommodation and assist with travel arrangements?
+  - Are there any specific documents or preparations employees need to complete before the move?
+
+  Having this information in advance would help me and the team prepare properly and ensure a smooth transition.
+
+  Thank you for your time and support. I look forward to hearing from you.
+
+  Best regards,
+  Project Manager
+
+
+- What made the difference:
+
+  The improved prompt included more details and specific questions, which helped the AI provide a more useful and relevant answer.
+
+
+--------------------------------------------------
+
+MESSAGE 2
+
+- Tool used:
+  ChatGPT
+
+- Original prompt:
+  Give me an idea for dinner.
+
+- Result:
+
+  How about making creamy chicken pasta with garlic and Parmesan tonight!
+
+  Why it's a great choice: Easy, delicious, filling, and takes around 25–30 minutes.
+
+  Ingredients:
+  - Chicken breast, cut into cubes
+  - Pasta
+  - 2 garlic cloves
+  - Cooking cream
+  - Parmesan cheese
+  - Salt, black pepper, paprika
+  - A little butter
+
+  Quick preparation:
+  1. Boil the pasta.
+  2. Season and cook the chicken until golden.
+  3. Add butter and garlic.
+  4. Pour in the cooking cream and add Parmesan.
+  5. Mix in the pasta and let everything combine.
+
+  Serve with a fresh green salad or garlic bread.
+
+
+- Improved prompt:
+
+  Suggest a quick and easy dinner for my family of four, including two children aged 9 and 6. I am currently busy preparing for a move and have very little time to cook. I need a simple, affordable, and healthy meal that takes no more than 20 minutes to prepare. Include the ingredients and preparation steps.
+
+
+- Result:
+
+  Chicken & Vegetable Wraps
+
+  Healthy
+  Budget-friendly
+  Kid-friendly
+
+  20 minutes
+
+  4 people
+
+  Ingredients:
+  - 4 large tortilla breads (or 6–8 small ones)
+  - 2 chicken breasts, cut into small cubes
+  - 1 bell pepper, chopped
+  - 1 small carrot, grated
+  - 1 cucumber, sliced
+  - A handful of lettuce
+  - ½ cup shredded cheese (optional)
+  - 2 tablespoons yogurt
+  - 1 tablespoon olive oil
+  - Salt, black pepper and paprika
+
+  Preparation:
+
+  1. Cook the chicken (8–10 minutes)
+
+     Heat olive oil in a pan. Add chicken, salt, pepper and paprika. Cook until completely cooked through.
+
+  2. Prepare the vegetables (3 minutes)
+
+     Wash and chop the lettuce, cucumber, bell pepper and carrot.
+
+  3. Make a quick sauce (1 minute)
+
+     Mix yogurt with a little salt and lemon juice.
+
+  4. Assemble the wraps (3–5 minutes)
+
+     Spread yogurt sauce over each tortilla, add chicken, vegetables and cheese. Fold and serve.
+
+  What to serve alongside?
+  - Baked potato wedges
+  - Fresh fruit
+
+  A little trick for the children:
+
+  For the 9-year-old and 6-year-old, serve the ingredients separately on a plate. Let them build their own wraps!
+
+  This makes dinner more fun, and they can choose the vegetables they like.
+
+  My time-saving tip: Since you're busy preparing for your move, use pre-washed lettuce, frozen chopped vegetables, or leftover cooked chicken whenever available. Less chopping, less washing up!
+
+  Enjoy your dinner!
+
+
+- What made the difference:
+
+  A clear, specific prompt with context and constraints produced a more relevant and useful answer.
+
+
+--------------------------------------------------
+
+MESSAGE 3
+
+- Tool used:
+  ChatGPT
+
+- Original prompt:
+  Explain pensions in simple words that a child can understand.
+
+- Result:
+
+  Imagine your grandmother worked as a teacher for many years. Every day, she went to school, taught children, and earned money.
+
+  Now she is older and has stopped working. Does that mean she stops receiving money?
+
+  No! That's where a pension comes in.
+
+  A pension is money that a person receives regularly after they retire (stop working because they are older or have worked for many years).
+
+  Think of it like this:
+
+  1. When your grandmother was working, she saved some money for her future.
+  2. Sometimes, her workplace or the government also helped save money for her.
+  3. When she retired, she started receiving money regularly.
+  4. She uses this money to buy food, pay bills, and take care of herself.
+
+  A simple example:
+
+  Imagine you put one chocolate in a special box every week. You keep doing this for many years. When you are older, you open the box and find lots of chocolate waiting for you!
+
+  A pension works in a similar way, but instead of chocolate, it is money.
+
+  Remember: A pension helps people have money to live on when they are no longer working.
+
+  So, even though Grandma doesn't go to work anymore, she can still receive money every month!
+
+
+- Improved prompt:
+
+  Explain what pensions are to my 9-year-old child, who is curious about why their grandmother no longer goes to work. Use simple words, a friendly tone, and an everyday example. Keep the explanation short and easy to understand.
+
+
+- Result:
+
+  Imagine your grandmother worked for many years, just like someone who goes to school or work every day. Now she is older, so she has decided to stop working. This is called retirement.
+
+  But how does she get money if she doesn't work anymore?
+
+  That's where a pension comes in!
+
+  A pension is money that people receive regularly after they retire. During their working years, they or their employers may put some money aside for the future. When they stop working, they receive money to help pay for food, bills, and other things they need.
+
+  Here's an everyday example:
+
+  Imagine you save a little money in your piggy bank every week. When you need to buy something later, you can use the money you saved!
+
+  A pension is a bit like that, but for grown-ups saving for the time when they stop working.
+
+  So, even though Grandma doesn't go to work anymore, she can still receive money every month to help take care of herself!
+
+
+- What made the difference:
+
+  Clearer instructions about the audience, tone, and length.
+
+
+
